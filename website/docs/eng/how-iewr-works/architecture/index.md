@@ -2,6 +2,8 @@
 
 Two ArchiMate diagrams show the iEWR boundary and the connections between its functions. Two scenarios show how the agent responds to a user action or to a change identified while checking a result.
 
+The diagrams and album were prepared for iEWR 7.0.8. The functions and relationships they show still apply in iEWR 7.0.9.
+
 [Open the full ArchiMate album (PDF, 14 pages)](iEWR-7.0.8-ArchiMate-Architecture-EN.pdf)
 
 ## A−0 · The iEWR boundary

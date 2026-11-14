@@ -24,7 +24,7 @@ A method may come from FPF, a professional standard, a paper, a book, a domain f
 
 **Dynamic Method Generation (DMG)** covers search, reuse, adaptation, and construction. Generation includes obtaining a suitable existing method; it does not mean inventing one for every task.
 
-For a new choice, the agent first looks for a sufficient contribution in FPF and reads the relevant original with its conditions. Where domain detail or local adaptation is needed, it consults MethodPack. It supplies a remaining gap using professional knowledge, available sources, and experience.
+For a new choice, the agent first looks for a sufficient contribution in FPF and reads the relevant original with its conditions. Where domain detail or local adaptation is needed, it consults MethodPack. It fills any remaining gap using professional knowledge, available materials, and experience. It searches online for methods when explicitly asked to do so.
 
 A sufficient basis already read is reused while its conditions hold. The process does not require traversing all FPF or reopening the repertoire before every action. Missing essential knowledge is identified specifically rather than filled by a plausible-sounding method name.
 
@@ -54,4 +54,4 @@ Methodology also consumes effort: finding and interpreting sources, preserving d
 
 People retain goals, value judgments, and undelegated decisions. Methods help organize the work; their presence does not supply missing data, tools, or authority.
 
-[How iEWR works](/ewr/eng/how-iewr-works/) · [Method catalog](https://github.com/instantiatio/iEWR/blob/7.0.8/docs/METHOD_CATALOG.md) · [Original FPF](https://github.com/ailev/FPF) · [Русский](/ewr/ru/foundations/methods/)
+[How iEWR works](/ewr/eng/how-iewr-works/) · [Method catalog](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/METHOD_CATALOG.md) · [Original FPF](https://github.com/ailev/FPF) · [Русский](/ewr/ru/foundations/methods/)

@@ -36,7 +36,7 @@ iEWR calls joint thinking **S3** and delegated work **S4**. These describe parti
 
 ## Environment components {#what-you-open}
 
-AGENTS.md is the entry point. The 7.0.8 application includes instructions, FPF, MethodPack, and resources for organizing engineering work: navigation, project directories, checks, and continuation materials. Your agent environment supplies file access, commands, computation, and other available tools.
+AGENTS.md is the entry point. The 7.0.9 application includes instructions, FPF, MethodPack, and resources for organizing engineering work: navigation, project directories, checks, and continuation materials. Your agent environment supplies file access, commands, computation, and other available tools.
 
 | Part | Role |
 |---|---|
@@ -64,7 +64,7 @@ These functions are used according to the task. They are not seven mandatory sta
 
 ## Functional architecture diagram {#functional-architecture}
 
-Diagram A0 shows how the seven functions in iEWR 7.0.8 connect the assignment, method choice, execution, and result checks.
+Diagram A0 shows how the seven functions in iEWR 7.0.9 connect the assignment, method choice, execution, and result checks.
 
 [![A0. Connections between the seven iEWR functions](architecture/IEWR-7.0.8-METHOD-ARCHIMATE-A0-r5.svg){ width="480" } Explore the full iEWR architecture](architecture/index.md)
 
@@ -72,17 +72,17 @@ Diagram A0 shows how the seven functions in iEWR 7.0.8 connect the assignment, m
 
 For a new method choice, the agent checks for a sufficient FPF contribution, then the applied detail needed from MethodPack. DMG supplies what remains missing through adaptation or construction. Already established sufficient grounds are reused.
 
-The supplied repertoire is a starting point. Within the assignment, the agent can obtain missing knowledge from professional sources, including the internet through available tools, adapt a suitable method, or construct and check what is missing. You do not need to commission each method separately. Useful contributions are retained in MethodPack for later tasks with their conditions and checking grounds.
+The agent looks up methods in the supplied FPF and the active MethodPack. Within the assignment, it can adapt a suitable method or develop and check one as needed. The agent searches online for methods when you explicitly ask it to. You do not need to commission each method separately. Useful contributions are retained in MethodPack for later tasks with their conditions and checking grounds.
 
-The supplied MethodPack contains 37 candidate descriptions. Their purpose, conditions, and checking grounds determine their use. See the [method catalog](https://github.com/instantiatio/iEWR/blob/7.0.8/docs/METHOD_CATALOG.md) and [FPF, DMG, and MethodPack](/ewr/eng/foundations/methods/).
+The supplied MethodPack contains 37 candidate descriptions. Their purpose, conditions, and checking grounds determine their use. See the [method catalog](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/METHOD_CATALOG.md) and [FPF, DMG, and MethodPack](/ewr/eng/foundations/methods/).
 
-The agent keeps a [method-use log](https://github.com/instantiatio/iEWR/blob/7.0.8/docs/METHOD_USE_LOG.md) in `project/artifacts/method-use-log.md`. The default is one line per distinct application of an FPF or MethodPack method. You can ask the agent for a more detailed entry.
+The agent keeps a [method-use log](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/METHOD_USE_LOG.md) in `project/artifacts/method-use-log.md`. The default is one line per distinct application of an FPF or MethodPack method. You can ask the agent for a more detailed entry.
 
 ## Context that continues with the project
 
 The agent organizes working materials and maintains the basis for continuation as the project changes. You do not need to design a separate context-storage system. Inputs belong in `project/source/`, results and checking materials in `project/artifacts/`, and continuation materials in `project/handoff/`.
 
-Useful records connect the current assignment, decisions, source editions, obtained results, checks, unfinished work, and next questions. In a new session, the agent recovers the relevant state from these files and checks what still applies. Ask “How can we continue this project?” and then discuss or assign the next contribution.
+Useful records connect the current assignment, decisions, source editions, obtained results, checks, unfinished work, and next questions. In a new session, the agent uses `project/handoff/CURRENT.json`, when present, to recover the current state and decisions. The method-use log helps identify the methods applied and their results. Ask “How can we continue this project?” and then discuss or assign the next contribution.
 
 The project folder carries this basis between sessions. In the [GEO CRM case](/ewr/eng/cases/geo-crm/), preserved context supported the observed Codex → DeepSeek Harness → Codex continuation and subsequent finance guides. The current instruction determines what to do next; a saved proposal does not become a new assignment on its own.
 
@@ -90,6 +90,6 @@ The project folder carries this basis between sessions. In the [GEO CRM case](/e
 
 The agent compares the actual result with the assigned use and criteria. A discovered problem can return the work to a requirement, assumption, method, implementation, or check. Passing tests is evidence about the properties those tests observe.
 
-The actual configuration determines available tools and access. Instructions guide the agent; technical protection is supplied by the ADE and connected systems where needed. [STATUS 7.0.8](https://github.com/instantiatio/iEWR/blob/7.0.8/STATUS.md) records release verification, and [Cases & Experiments](/ewr/eng/cases/) provides a checked application.
+The actual configuration determines available tools and access. Instructions guide the agent; technical protection is supplied by the ADE and connected systems where needed. [STATUS 7.0.9](https://github.com/instantiatio/iEWR/blob/7.0.9/STATUS.md) records release verification, and [Cases & Experiments](/ewr/eng/cases/) provides a checked application.
 
-[Try iEWR](/ewr/eng/try/) · [Architecture](https://github.com/instantiatio/iEWR/blob/7.0.8/ARCHITECTURE.json) · [Full ConOps](https://github.com/instantiatio/iEWR/blob/7.0.8/docs/IEWR_CONOPS.md) · [Русский](/ewr/ru/how-iewr-works/)
+[Try iEWR](/ewr/eng/try/) · [Architecture](https://github.com/instantiatio/iEWR/blob/7.0.9/ARCHITECTURE.json) · [Full ConOps](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/IEWR_CONOPS.md) · [Русский](/ewr/ru/how-iewr-works/)
