@@ -4,7 +4,17 @@ This directory holds the **current canonical editions** of documents for studyin
 
 Earlier committed editions remain available in Git history. Use **History** on a file's GitHub page to see changes and open earlier revisions. Git records an edition when changes are committed. To make it available on GitHub, push the commit or save the change through the GitHub editor.
 
-Documents will be added separately.
+## Documents
+
+The full texts are currently in Russian.
+
+1. [Instantiatio](instantiatio.md) — intention, models, activity, and a working result.
+2. [Nine AI-native-first principles](ai-native-first.md) — edition 1.1, dated 28 October 2026.
+3. [System Formation](system-formation.md) — forming systems and determining the work they need.
+4. [Engineering Work Runtime](engineering-work-runtime.md) — the class of environments that organize, perform, check, and continue engineering work.
+5. [DEC — Dynamic Engram Control](dec.md) — the 19 November 2026 conceptual model of managing acquired experience and attention in human–AI collaboration.
+
+The Instantiatio and EWR texts include editorial updates to align their descriptions with the accepted concepts and the current FPF, MethodPack, and DMG basis. The AI-native-first, System Formation, and DEC texts retain their supplied wording. DEC's research status is stated in the document.
 
 ## Русский
 
@@ -12,4 +22,12 @@ Documents will be added separately.
 
 Предыдущие редакции сохраняются в истории Git при каждом коммите. На странице файла в GitHub откройте **History**, чтобы посмотреть изменения и прежние редакции. Для сохранения редакции на GitHub нужно отправить коммит в репозиторий или сохранить изменение через редактор GitHub.
 
-Документы будут добавлены отдельно.
+## Документы
+
+1. [Instantiatio](instantiatio.md) — намерение, модели, деятельность и работающий результат.
+2. [Девять принципов AI-native-first](ai-native-first.md) — редакция 1.1 от 28 октября 2026 года.
+3. [System Formation — система обретает форму](system-formation.md) — формирование систем и определение необходимой работы.
+4. [EWR — среда инженерной деятельности](engineering-work-runtime.md) — класс сред, обеспечивающих организацию, исполнение, проверку и продолжение инженерной работы.
+5. [DEC — управление опытом и вниманием когнитивного симбиота](dec.md) — концептуальная модель от 19 ноября 2026 года.
+
+В тексты Instantiatio и EWR внесены редакционные уточнения, согласующие описание с принятыми понятиями и текущей основой FPF, MethodPack и DMG. AI-native-first, System Formation и DEC сохраняют исходные формулировки. Исследовательский статус DEC указан в документе.
