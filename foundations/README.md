@@ -8,13 +8,13 @@ Earlier committed editions remain available in Git history. Use **History** on a
 
 The full texts are currently in Russian.
 
-1. [Instantiatio](instantiatio.md) — intention, models, activity, and a working result.
+1. [Instantiatio](instantiatio.md) — the complete five-part series on how AI changes human activity, from language and shared cognition to turning intentions into results and choosing which goals to pursue.
 2. [Nine AI-native-first principles](ai-native-first.md) — edition 1.3, dated 28 November 2026.
 3. [System Formation](system-formation.md) — EWR S3S4 project edition, published here on 28 November 2026. The system’s purpose and current state guide the choice of engineering work.
 4. [Engineering Work Runtime](engineering-work-runtime.md) — the class of environments that organize, perform, check, and continue engineering work.
 5. [DEC — Dynamic Engram Control](dec.md) — the 19 November 2026 conceptual model of managing acquired experience and attention in human–AI collaboration.
 
-The Instantiatio and EWR texts include editorial updates to align their descriptions with the accepted concepts and the current FPF, MethodPack, and DMG basis. The System Formation and DEC texts retain their supplied wording. DEC's research status is stated in the document.
+The EWR text includes editorial updates on FPF, MethodPack, and DMG. The Instantiatio, System Formation, and DEC texts retain their supplied wording. DEC's research status is stated in the document.
 
 ## Русский
 
@@ -24,10 +24,10 @@ The Instantiatio and EWR texts include editorial updates to align their descript
 
 ## Документы
 
-1. [Instantiatio](instantiatio.md) — намерение, модели, деятельность и работающий результат.
+1. [Инстанциация](instantiatio.md) — полный цикл из пяти глав о том, как AI меняет человеческую деятельность: от языка и совместного мышления до воплощения намерений и выбора целей.
 2. [Девять принципов AI-native-first](ai-native-first.md) — редакция 1.3 от 28 ноября 2026 года.
 3. [System Formation — система обретает форму](system-formation.md) — редакция из проекта EWR S3S4, опубликованная здесь 28 ноября 2026 года. Назначение и текущее состояние системы определяют, какая инженерная работа нужна дальше.
 4. [EWR — среда инженерной деятельности](engineering-work-runtime.md) — класс сред, обеспечивающих организацию, исполнение, проверку и продолжение инженерной работы.
 5. [DEC — управление опытом и вниманием когнитивного симбиота](dec.md) — концептуальная модель от 19 ноября 2026 года.
 
-В тексты Instantiatio и EWR внесены редакционные уточнения, согласующие описание с принятыми понятиями и текущей основой FPF, MethodPack и DMG. System Formation и DEC сохраняют исходные формулировки. Исследовательский статус DEC указан в документе.
+В текст EWR внесены редакционные уточнения о FPF, MethodPack и DMG. «Инстанциация», System Formation и DEC сохраняют исходные формулировки. Исследовательский статус DEC указан в документе.
