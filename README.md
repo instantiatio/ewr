@@ -1,6 +1,11 @@
-# Instantiatio website
+# Instantiatio
 
-The bilingual research and engineering website for Instantiatio / iEWR.
+Materials of the Instantiatio research programme and its bilingual research and engineering website.
+
+- [Foundations](foundations/) contains the current canonical editions of documents for studying Instantiatio.
+- [Website source](website/) contains the English and Russian website, its design, and published case materials.
+
+## Website
 
 - [English](https://instantiatio.github.io/ewr/eng/)
 - [Русский](https://instantiatio.github.io/ewr/ru/)
