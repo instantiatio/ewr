@@ -66,6 +66,8 @@ Explore the ideas behind the work whenever you want to go deeper:
 - [The nine AI-native-first principles](/ewr/eng/foundations/ai-native-first/)
 - [System Formation](/ewr/eng/foundations/system-formation/)
 - [Engineering Work Runtime](/ewr/eng/foundations/ewr/)
-- [FPF and Dynamic Method Generation](/ewr/eng/foundations/methods/)
+- [Dynamic Engram Control (DEC)](/ewr/eng/foundations/dec/)
+
+Further reading — [FPF and Dynamic Method Generation](/ewr/eng/foundations/methods/).
 
 [All foundations →](/ewr/eng/foundations/){ .section-action }

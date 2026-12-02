@@ -24,6 +24,6 @@ Assessing DEC’s value means comparing the quality of engineering decisions, er
 
 ## DEC in EWR S3S4 8.0.5
 
-When you connect a Memebase, DEC helps the agent find relevant decisions and methods from earlier tasks and check whether they apply to the current one. The Markdown files stay in a separate folder. The agent can propose a new entry and saves it when you confirm or ask directly. [How to connect memory](/ewr/eng/try/#external-memory) · [How DEC uses an entry](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/DEC.md#find-experience)
+In the DEC model, S3S4Memory is the long-term store for experience. In EWR S3S4 8.0.5, a Memebase folder holds those records as Markdown files. When you connect it, DEC helps the agent find relevant decisions and methods from earlier tasks and check whether they apply to the current one. The agent can propose a new entry and saves it when you confirm or ask directly. [How to connect memory](/ewr/eng/try/#external-memory) · [How DEC uses an entry](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/DEC.md#find-experience)
 
 [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/dec/)

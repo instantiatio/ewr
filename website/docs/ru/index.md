@@ -66,6 +66,8 @@ EWR S3S4 самостоятельно организует, выполняет �
 - [Девять принципов AI-native-first](/ewr/ru/foundations/ai-native-first/)
 - [System Formation](/ewr/ru/foundations/system-formation/)
 - [Engineering Work Runtime](/ewr/ru/foundations/ewr/)
-- [FPF и Dynamic Method Generation](/ewr/ru/foundations/methods/)
+- [Dynamic Engram Control (DEC)](/ewr/ru/foundations/dec/)
+
+Дополнительно о методах — [FPF и Dynamic Method Generation](/ewr/ru/foundations/methods/).
 
 [Все основания →](/ewr/ru/foundations/){ .section-action }

@@ -8,9 +8,13 @@ from bs4 import BeautifulSoup
 
 
 def on_config(config):
-    digest = hashlib.sha256((Path(__file__).parent / 'assets/site.css').read_bytes()).hexdigest()[:12]
-    config.extra_css = [value + '?v=' + digest if value == '/ewr/assets/site.css' else value
-                        for value in config.extra_css]
+    def version_asset(values, filename):
+        digest = hashlib.sha256((Path(__file__).parent / 'assets' / filename).read_bytes()).hexdigest()[:12]
+        url = f'/ewr/assets/{filename}'
+        return [f'{url}?v={digest}' if value == url else value for value in values]
+
+    config.extra_css = version_asset(config.extra_css, 'site.css')
+    config.extra_javascript = version_asset(config.extra_javascript, 'site.js')
     return config
 
 

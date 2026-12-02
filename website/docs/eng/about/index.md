@@ -8,7 +8,7 @@ The programme connects the [nine AI-native-first principles](/ewr/eng/foundation
 
 EWR S3S4 is the programme's practical implementation: an application for organizing and performing engineering work with AI. [How EWR S3S4 works](/ewr/eng/how-iewr-works/) explains its structure and execution environment.
 
-This site describes **EWR S3S4 8.0.5 Eternal Alpha**. [Try EWR S3S4](/ewr/eng/try/) is the practical entry; [Cases & Experiments](/ewr/eng/cases/) connects work to results and checks. Foundations provides optional full conceptual materials.
+This site describes **EWR S3S4 8.0.5 Eternal Alpha**. [Try EWR S3S4](/ewr/eng/try/) is the practical entry; [Cases & Experiments](/ewr/eng/cases/) connects work to results and checks. [Foundations](/ewr/eng/foundations/) provides optional full conceptual materials.
 
 ## Authorship and sources
 
