@@ -125,4 +125,4 @@ AI-native-first не требует максимальной автономно�
 **Общий принцип — максимально обоснованная самостоятельность исполнителя при сохранении необходимого контроля над результатом и последствиями.**
 
 
-[Попробовать iEWR](/ewr/ru/try/) · [Основания](/ewr/ru/foundations/) · [English](/ewr/eng/foundations/ai-native-first/)
+[Попробовать EWR S3S4](/ewr/ru/try/) · [Основания](/ewr/ru/foundations/) · [English](/ewr/eng/foundations/ai-native-first/)

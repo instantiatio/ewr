@@ -1,10 +1,10 @@
 # Applications
 
-iEWR helps turn an idea into a result you can check: an app or website, a study, a calculation, an engineering design, a method, or a new working arrangement. It can create new things and improve existing ones, from code and data to technical systems and organizations.
+EWR S3S4 helps turn an idea into a result you can check: an app or website, a study, a calculation, an engineering design, a method, or a new working arrangement. It can create new things and improve existing ones, from code and data to technical systems and organizations.
 
 Start in ordinary words: “Build a website for this service”, “Investigate what is causing these deviations”, “Compare the upgrade options”, or “Help redesign this handoff”. The agent clarifies the task, organizes the work, selects methods, carries it out, and retains the context for continuation.
 
-[Try iEWR →](/ewr/eng/try/){ .section-action }
+[Try EWR S3S4 →](/ewr/eng/try/){ .section-action }
 
 Below is a map of uses and possible results. Conditions sit alongside the tasks: some need only files and code, others need specialized tools, equipment, or participants. [Cases & Experiments](/ewr/eng/cases/) records work actually performed and its checks.
 
@@ -74,11 +74,11 @@ Results can include alternatives, criteria, calculations, scenarios, and a recom
 
 - **Method engineering.** Ways of doing the work, selection conditions, variants, and check results. The agent looks up methods in FPF and MethodPack, reuses or adapts them, and develops new methods as needed. It can search online for methods when you explicitly ask it to. Useful methods are retained in MethodPack with their grounds and conditions of use.
 
-- **Domain Principle Frameworks — DPFs.** A connected system of patterns for recurring domain problems. FPF is already connected in 7.0.9: a separate DPF assignment invokes the original canonical method and assessment of both patterns and the package. Accumulating ordinary methods in MethodPack does not by itself produce a DPF.
+- **Domain Principle Frameworks — DPFs.** A connected system of patterns for recurring domain problems. FPF is already connected in 8.0.5: a separate DPF assignment invokes the original canonical method and assessment of both patterns and the package. Accumulating ordinary methods in MethodPack does not by itself produce a DPF.
 
 - **Guidance and learning materials.** Guides, procedures, examples, exercises, and self-check tools based on sources and practical experience. Content applicability and learning outcomes are checked for the material’s intended use.
 
-**AI is not limited to the starting repertoire of methods.** DMG covers finding, reusing, adapting, and constructing ways of working using FPF and the domain sources needed. You do not have to commission every new method separately. See [FPF, DMG & MethodPack](/ewr/eng/foundations/methods/) and [DPF creation in 7.0.9](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/DPF_CREATION.md).
+**AI is not limited to the starting repertoire of methods.** DMG covers finding, reusing, adapting, and constructing ways of working using FPF and the domain sources needed. You do not have to commission every new method separately. See [FPF, DMG & MethodPack](/ewr/eng/foundations/methods/) and [DPF creation in 8.0.5](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/DPF_CREATION.md).
 
 ## Physical products and operations {#physical-engineering}
 
@@ -100,14 +100,14 @@ Results can include alternatives, criteria, calculations, scenarios, and a recom
 
 ## Self-developing engineering environment {#self-developing-engineering-environment}
 
-**An assignment:** “Investigate this difficulty in iEWR’s own behavior, improve the way it works, and check the change.”
+**An assignment:** “Investigate this difficulty in EWR S3S4’s own behavior, improve the way it works, and check the change.”
 
-iEWR itself can be the subject: instructions, navigation, methods, architecture, and supporting tools. You set the goal and scope; the agent investigates, changes, and checks the environment using its own engineering means. A project method can also improve during an ordinary assignment. When you ask the agent to change iEWR itself, it applies System Formation to iEWR. This is called Recursive System Formation. See the [7.0.9 self-development procedure](https://github.com/instantiatio/iEWR/blob/7.0.9/docs/SELF_DEVELOPMENT.md).
+EWR S3S4 itself can be the subject: instructions, navigation, methods, architecture, and supporting tools. You set the goal and scope; the agent investigates, changes, and checks the environment using its own engineering means. A project method can also improve during an ordinary assignment. When you ask the agent to change EWR S3S4 itself, it applies System Formation to EWR S3S4. This is called Recursive System Formation. See the [8.0.5 self-development procedure](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/SELF_DEVELOPMENT.md).
 
 ## Context that supports continuation {#continuation}
 
 Source materials, decisions, results, checks, and unfinished work are retained in the project folder. A later session uses them to recover the basis for the work. In GEO CRM this supported continuation along Codex → DeepSeek Harness → Codex, followed by guides to the system that had been built.
 
-You can assign a specific result, think through a question together, or ask “What can you do?” and “How can we continue this project?”. [How iEWR works](/ewr/eng/how-iewr-works/) explains the environment and its working arrangements.
+You can assign a specific result, think through a question together, or ask “What can you do?” and “How can we continue this project?”. [How EWR S3S4 works](/ewr/eng/how-iewr-works/) explains the environment and its working arrangements.
 
-[Try iEWR](/ewr/eng/try/) · [Cases & Experiments](/ewr/eng/cases/) · [Русский](/ewr/ru/applications/)
+[Try EWR S3S4](/ewr/eng/try/) · [Cases & Experiments](/ewr/eng/cases/) · [Русский](/ewr/ru/applications/)

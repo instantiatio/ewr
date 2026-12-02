@@ -20,4 +20,4 @@ The project owner set the task and chose the visual style. The agent in iEWR bui
 
 [Read the website case study](/ewr/eng/cases/instantiatio-website/).
 
-[Try iEWR](/ewr/eng/try/) · [How iEWR works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/cases/)
+[Try EWR S3S4](/ewr/eng/try/) · [How iEWR works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/cases/)

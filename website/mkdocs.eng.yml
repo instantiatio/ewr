@@ -1,6 +1,6 @@
 INHERIT: mkdocs.base.yml
 site_url: https://instantiatio.github.io/ewr/eng/
-site_description: AI-native-first engineering. People define goals and accept results; AI organizes and performs the work. Try iEWR.
+site_description: AI-native-first engineering. People define goals and accept results; AI organizes and performs the work. Try EWR S3S4.
 docs_dir: docs/eng
 theme:
   language: en

@@ -50,6 +50,6 @@
 
 ## Место в Instantiatio
 
-[AI-native-first](/ewr/ru/foundations/ai-native-first/) задаёт принципы организации деятельности. System Formation объясняет, как система определяет необходимую работу. [EWR](/ewr/ru/foundations/ewr/) предоставляет обеспечивающую среду. В iEWR AI использует контекст, методы, инструменты и обратную связь, чтобы организовывать и выполнять эту работу по поручению человека.
+[AI-native-first](/ewr/ru/foundations/ai-native-first/) задаёт принципы организации деятельности. System Formation объясняет, как система определяет необходимую работу. [EWR](/ewr/ru/foundations/ewr/) предоставляет обеспечивающую среду. В EWR S3S4 AI использует контекст, методы, инструменты и обратную связь, чтобы организовывать и выполнять эту работу по поручению человека.
 
-[Попробовать iEWR](/ewr/ru/try/) · [Как устроена iEWR](/ewr/ru/how-iewr-works/) · [English](/ewr/eng/foundations/system-formation/)
+[Попробовать EWR S3S4](/ewr/ru/try/) · [Как устроена EWR S3S4](/ewr/ru/how-iewr-works/) · [English](/ewr/eng/foundations/system-formation/)

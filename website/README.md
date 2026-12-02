@@ -1,4 +1,4 @@
-# Instantiatio / iEWR website
+# Instantiatio / EWR S3S4 website
 
 MkDocs Material website for <https://instantiatio.github.io/ewr/>.
 English is primary at `/ewr/eng/`; Russian is at `/ewr/ru/`. The project root
@@ -48,7 +48,7 @@ are in `assets/`; the quotation experiment has an inspectable evidence package,
 and GEO CRM links to its illustrated PDF report.
 Do not copy raw project archives or private working records here.
 
-Conceptual sources: the Instantiatio research programme’s texts. Technical descriptions: iEWR **7.0.9**, pinned in page
+Conceptual sources: the Instantiatio research programme’s texts. Technical descriptions: EWR S3S4 **8.0.5**, pinned in page
 links. GEO CRM evidence identifies its separate **7.0.0** environment. Screenshots
 show synthetic data and the current English CRM interface in both languages.
 

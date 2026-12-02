@@ -70,4 +70,4 @@ The application is a local demonstration with synthetic data and manual payment 
 
 The report documents the work, results, checks, and source edition. To rerun the commands in the report, you need the full project package with the source code, tests, and calculation-check script. The site provides the report, guides, and screenshots. The full package is not available here.
 
-[Cases & Experiments](/ewr/eng/cases/) · [Try iEWR](/ewr/eng/try/) · [Русский](/ewr/ru/cases/geo-crm/)
+[Cases & Experiments](/ewr/eng/cases/) · [Try EWR S3S4](/ewr/eng/try/) · [Русский](/ewr/ru/cases/geo-crm/)

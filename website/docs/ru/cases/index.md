@@ -20,4 +20,4 @@
 
 [Прочитать кейс о создании сайта](/ewr/ru/cases/instantiatio-website/).
 
-[Попробовать iEWR](/ewr/ru/try/) · [Как устроена iEWR](/ewr/ru/how-iewr-works/) · [English](/ewr/eng/cases/)
+[Попробовать EWR S3S4](/ewr/ru/try/) · [Как устроена iEWR](/ewr/ru/how-iewr-works/) · [English](/ewr/eng/cases/)

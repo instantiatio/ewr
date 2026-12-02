@@ -4,7 +4,7 @@
 
 [Full text](https://github.com/instantiatio/ewr/blob/main/foundations/eng/engineering-work-runtime.md)
 
-It brings together the AI performer, professional methods, execution tools, and project resources. iEWR is a working environment of this kind: AI independently organizes and performs engineering work assigned by a person.
+It brings together the AI performer, professional methods, execution tools, and project resources. EWR S3S4 is a working environment of this kind: AI independently organizes and performs engineering work assigned by a person.
 
 ## What the environment contributes
 
@@ -25,7 +25,7 @@ The primary user has an intention and domain understanding: enough to judge the 
 
 The person sets the assignment, value, and delegation bounds. EWR connects these contributions in the actual working configuration. Existing agents and tools may provide much of the necessary support; extra mechanisms are added when they supply a needed property.
 
-In iEWR 7.0.9, the methodological combination is **Instructions + FPF + MethodPack**. [DMG](/ewr/eng/foundations/methods/) obtains a suitable way of working through search, reuse, adaptation, or construction. Domain frameworks, professional literature, standards, and skills can supply useful methods.
+In EWR S3S4 8.0.5, the methodological combination is **Instructions + FPF + MethodPack**. [DMG](/ewr/eng/foundations/methods/) obtains a suitable way of working through search, reuse, adaptation, or construction. Domain frameworks, professional literature, standards, and skills can supply useful methods.
 
 ## Work takes shape during execution
 
@@ -51,8 +51,8 @@ Methods and the supporting environment can also be improved through an assigned 
 
 ## Place in the programme
 
-Instantiatio studies the realization of intent. AI-native-first supplies principles for organizing activity. System Formation connects the system to the necessary work. EWR describes the supporting environment; iEWR provides its practical implementation.
+Instantiatio studies the realization of intent. AI-native-first supplies principles for organizing activity. System Formation connects the system to the necessary work. EWR describes the supporting environment; EWR S3S4 provides its practical implementation.
 
 Together they motivate the question of which systems a person or small team can now create, and at what total cost and quality.
 
-[Try iEWR](/ewr/eng/try/) · [How iEWR works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/foundations/ewr/)
+[Try EWR S3S4](/ewr/eng/try/) · [How EWR S3S4 works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/foundations/ewr/)

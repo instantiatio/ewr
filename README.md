@@ -9,7 +9,7 @@ Materials of the Instantiatio research programme and its bilingual research and 
 
 - [English](https://instantiatio.github.io/ewr/eng/)
 - [Русский](https://instantiatio.github.io/ewr/ru/)
-- [iEWR agent-native application, documentation and releases](https://github.com/instantiatio/iEWR)
+- [EWR S3S4 agent-native application, documentation and releases](https://github.com/instantiatio/ewr-s3s4)
 
 Website source is in `website/`. It uses MkDocs Material, locally served Manrope,
 English/Russian content, native search and the existing Plausible analytics snippet.

@@ -1,6 +1,6 @@
-# Working with iEWR: Skills for Engineers and Team Leads {#advanced-use}
+# Working with EWR S3S4: Skills for Engineers and Team Leads {#advanced-use}
 
-Engineers give iEWR work within their area of responsibility, take part in key decisions, and assess the outcome. Engineering team leads do the same for more complex systems, where decisions affect one another and the goal may become clearer as the work progresses.
+Engineers give EWR S3S4 work within their area of responsibility, take part in key decisions, and assess the outcome. Engineering team leads do the same for more complex systems, where decisions affect one another and the goal may become clearer as the work progresses.
 
 Develop these skills on your own tasks. Start by describing in plain language what you need, who needs it, and what they will use it for. If the outcome is still unclear, describe the problem you are facing.
 
@@ -70,4 +70,4 @@ An engineering team creates or changes a target system. Within its mandate, the 
 
 Shared project context helps participants see how decisions connect. Working together also requires agreement on goals, contributions, responsibilities, and authority. Participants need to know whose work they depend on, who receives their results, and who integrates them.
 
-[Try iEWR](/ewr/eng/try/) · [How iEWR works](/ewr/eng/how-iewr-works/)
+[Try EWR S3S4](/ewr/eng/try/) · [How EWR S3S4 works](/ewr/eng/how-iewr-works/)

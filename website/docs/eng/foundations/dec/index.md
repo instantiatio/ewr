@@ -22,4 +22,8 @@ In the experiment described in the 19 November 2026 edition, AI proposes engrams
 
 Assessing DEC’s value means comparing the quality of engineering decisions, errors in transferring a lesson, and costs, including demands on human attention. Recalling an engram may change a decision. Whether the experience improved that decision is a separate question for comparative trials.
 
+## DEC in EWR S3S4 8.0.5
+
+When you connect a Memebase, DEC helps the agent find relevant decisions and methods from earlier tasks and check whether they apply to the current one. The Markdown files stay in a separate folder. The agent can propose a new entry and saves it when you confirm or ask directly. [How to connect memory](/ewr/eng/try/#external-memory) · [How DEC uses an entry](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/DEC.md#find-experience)
+
 [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/dec/)
