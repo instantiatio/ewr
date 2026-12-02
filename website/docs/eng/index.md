@@ -8,7 +8,7 @@ hide:
 
 **Instantiatio** is a research programme on AI-native-first work. People set goals, evaluate options, and make key decisions.
 
-**EWR S3S4** (formerly iEWR) is an AGENTS.md-based agent-native application for Codex and other compatible environments.
+**EWR S3S4** is an AGENTS.md-based agent-native application for Codex and other compatible environments.
 
 EWR S3S4 independently organizes, carries out, and checks the work within the scope of the assignment.<sup class="hero-section-ref"><a href="#who-does-what" aria-label="Section 03. Who does what">03</a></sup>
 
