@@ -27,6 +27,7 @@ nav:
       - AI-native-first: foundations/ai-native-first/index.md
       - System Formation: foundations/system-formation/index.md
       - Engineering Work Runtime: foundations/ewr/index.md
+      - Dynamic Engram Control: foundations/dec/index.md
       - FPF, DMG & MethodPack: foundations/methods/index.md
       - Why Codex needs EWR: foundations/why-codex-needs-iewr/index.md
   - About: about/index.md

@@ -16,7 +16,7 @@ PATHS = ('', 'try/', 'try/advanced/', 'applications/', 'cases/', 'cases/recursiv
          'cases/geo-crm/',
          'cases/instantiatio-website/', 'foundations/',
          'foundations/instantiatio/', 'foundations/ai-native-first/',
-         'foundations/system-formation/', 'foundations/ewr/',
+         'foundations/system-formation/', 'foundations/ewr/', 'foundations/dec/',
          'foundations/methods/', 'foundations/why-codex-needs-iewr/', 'how-iewr-works/',
          'how-iewr-works/architecture/', 'about/')
 PRIVATE = re.compile(r'/Users/[^\s<]+|/home/[^\s<]+|/private/(?:tmp|var)/[^\s<]+'
