@@ -2,6 +2,8 @@
 
 **Engineering Work Runtime (EWR) is a concept for an engineering environment that organizes and supports work by people and AI, from intent to a checked result and its continuation.**
 
+[Full text](https://github.com/instantiatio/ewr/blob/main/foundations/eng/engineering-work-runtime.md)
+
 It brings together the AI performer, professional methods, execution tools, and project resources. iEWR is a working environment of this kind: AI independently organizes and performs engineering work assigned by a person.
 
 ## What the environment contributes

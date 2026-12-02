@@ -2,6 +2,8 @@
 
 *Principles edition: 1.1.*
 
+[Full text (edition 1.3)](https://github.com/instantiatio/ewr/blob/main/foundations/eng/ai-native-first.md)
+
 **AI-native-first** is an approach to designing activity around the capabilities of artificial intelligence. It reconsiders which functions are necessary, who should perform them, and how to obtain the result.
 
 The approach combines independent intellectual execution by AI, checking results, and human control over goals, authority, and consequential decisions. The nine principles describe complementary aspects of this organization of activity; they do not rank the importance of its functions.

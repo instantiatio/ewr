@@ -2,6 +2,8 @@
 
 **System Formation is an engineering approach in which understanding a system's purpose, use, and current state determines the work needed to create or change it.**
 
+[Full text](https://github.com/instantiatio/ewr/blob/main/foundations/eng/system-formation.md)
+
 The system may be an application, a physical product, an organization, or another engineered result. Its emerging state determines which contribution is needed next.
 
 ## Work follows the system
