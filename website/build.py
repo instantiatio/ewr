@@ -29,7 +29,7 @@ def main():
         (stage / 'index.html').write_text('''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Instantiatio / EWR S3S4</title>
+<title>Instantiatio / EWR S34</title>
 <link rel="canonical" href="https://instantiatio.github.io/ewr/eng/">
 <meta http-equiv="refresh" content="0; url=eng/">
 </head><body><p><a href="eng/">Continue in English</a> · <a href="ru/">Русский</a></p>

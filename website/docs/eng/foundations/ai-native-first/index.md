@@ -116,4 +116,4 @@ The goal determines the organization of activity. Evaluation and choice guide cr
 
 The fitness of a particular arrangement depends on result quality, acceptable consequences, and the full cost of obtaining the result. The general principle is **the greatest justified independence of the performer, with the necessary control over results and consequences**.
 
-[Try EWR S3S4](/ewr/eng/try/) · [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/ai-native-first/)
+[Try EWR S34](/ewr/eng/try/) · [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/ai-native-first/)

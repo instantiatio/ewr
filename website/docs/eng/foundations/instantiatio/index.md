@@ -47,8 +47,8 @@ As execution becomes easier, choosing which possibilities deserve attention beco
 - [AI-native-first](/ewr/eng/foundations/ai-native-first/) provides principles for organizing activity around AI capabilities.
 - [System Formation](/ewr/eng/foundations/system-formation/) connects the work to the purpose and current state of the system.
 - [Engineering Work Runtime](/ewr/eng/foundations/ewr/) describes the supporting engineering environment.
-- **EWR S3S4** is the working environment in which AI organizes and performs assigned engineering work using these ideas.
+- **EWR S34** is the working environment in which AI organizes and performs assigned engineering work using these ideas.
 
 The programme investigates which new possibilities this organization makes practical and under what conditions it produces useful results.
 
-[Try EWR S3S4](/ewr/eng/try/) · [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/instantiatio/)
+[Try EWR S34](/ewr/eng/try/) · [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/instantiatio/)

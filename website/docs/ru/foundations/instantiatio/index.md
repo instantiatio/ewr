@@ -47,8 +47,8 @@ Instantiatio — исследовательская программа о воп
 - [AI-native-first](/ewr/ru/foundations/ai-native-first/) задаёт принципы организации деятельности с учётом возможностей AI.
 - [System Formation](/ewr/ru/foundations/system-formation/) связывает работу с назначением и текущим состоянием системы.
 - [Engineering Work Runtime](/ewr/ru/foundations/ewr/) описывает обеспечивающую инженерную среду.
-- **EWR S3S4** — действующая среда, в которой AI организует и выполняет порученную инженерную работу с опорой на эти идеи.
+- **EWR S34** — действующая среда, в которой AI организует и выполняет порученную инженерную работу с опорой на эти идеи.
 
 Программа исследует, какие новые возможности становятся практически доступными при такой организации и в каких условиях она даёт полезные результаты.
 
-[Попробовать EWR S3S4](/ewr/ru/try/) · [Основания](/ewr/ru/foundations/) · [English](/ewr/eng/foundations/instantiatio/)
+[Попробовать EWR S34](/ewr/ru/try/) · [Основания](/ewr/ru/foundations/) · [English](/ewr/eng/foundations/instantiatio/)

@@ -1,12 +1,12 @@
 # First experiment
 
-A small assignment with known expected answers: check quotation expiry dates. First [open an EWR S3S4 project](/ewr/eng/try/#download). This experiment needs Python 3 and uses its standard library. Python is not a general requirement for other EWR S3S4 tasks.
+A small assignment with known expected answers: check quotation expiry dates. First [open an EWR S34 project](/ewr/eng/try/#download). This experiment needs Python 3 and uses its standard library. Python is not a general requirement for other EWR S34 tasks.
 
 ## Give the assignment
 
 This checked experiment builds a quotation-expiry checker. It includes an exact final-day boundary and invalid dates, so you can assess more than whether a program starts.
 
-It requires Python 3 and uses only the standard library. Python is not a general requirement for questions or other work in EWR S3S4.
+It requires Python 3 and uses only the standard library. Python is not a general requirement for questions or other work in EWR S34.
 
 Copy the following assignment into the new conversation:
 
@@ -49,6 +49,6 @@ If the agent only proposes a plan, ask it to carry out and check the assigned so
 
 ## Evidence
 
-This experiment was performed with EWR S3S4 7.0.6. Its result, repeated checks, exact conditions, and file package are in the [experiment case](/ewr/eng/cases/quotation-expiry/). The original assignment is retained here so you can compare your run with the expected answers.
+This experiment was performed with EWR S34 7.0.6. Its result, repeated checks, exact conditions, and file package are in the [experiment case](/ewr/eng/cases/quotation-expiry/). The original assignment is retained here so you can compare your run with the expected answers.
 
-[Try EWR S3S4](/ewr/eng/try/) · [Русский](/ewr/ru/try/first-experiment/)
+[Try EWR S34](/ewr/eng/try/) · [Русский](/ewr/ru/try/first-experiment/)

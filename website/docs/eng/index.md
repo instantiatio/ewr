@@ -8,23 +8,23 @@ hide:
 
 **Instantiatio** is a research programme on AI-native-first work. People set goals, evaluate options, and make key decisions.
 
-**EWR S3S4** is an AGENTS.md-based agent-native application for Codex and other compatible environments.
+**EWR S34** is an AGENTS.md-based agent-native application for Codex and other compatible environments.
 
-EWR S3S4 independently organizes, carries out, and checks the work within the scope of the assignment.<sup class="hero-section-ref"><a href="#who-does-what" aria-label="Section 03. Who does what">03</a></sup>
+EWR S34 independently organizes, carries out, and checks the work within the scope of the assignment.<sup class="hero-section-ref"><a href="#who-does-what" aria-label="Section 03. Who does what">03</a></sup>
 
 Stop managing AI — take charge of the outcome!
 
-[Try EWR S3S4](/ewr/eng/try/){ .md-button .md-button--primary } · [Download 8.0.5 Eternal Alpha](https://github.com/instantiatio/ewr-s3s4/releases/download/8.0.5/EWR-S3S4-8.0.5-Eternal-Alpha.zip)
+[Try EWR S34](/ewr/eng/try/){ .md-button .md-button--primary } · [Download 8.0.6 Eternal Alpha](https://github.com/instantiatio/ewr-s34/releases/download/8.0.6/EWR-S34-8.0.6-Eternal-Alpha.zip)
 
 ## Start with a task or a question
 
-Open the EWR S3S4 folder in Codex or another compatible agent environment. You can begin with a rough idea. Describe the result you want; EWR S3S4 helps clarify the task, find suitable methods, and organize the work. You can ask it to explain its capabilities and how to use them in ordinary words.
+Open the EWR S34 folder in Codex or another compatible agent environment. You can begin with a rough idea. Describe the result you want; EWR S34 helps clarify the task, find suitable methods, and organize the work. You can ask it to explain its capabilities and how to use them in ordinary words.
 
 Project materials, decisions, results, checks, and unfinished work are kept in the project so another session can pick them up. Start with “What can you do?”, “Help me work through my task”, or “How can we continue this project?”.
 
-[Try EWR S3S4](/ewr/eng/try/) covers download, startup, and getting started on your own task. [How EWR S3S4 works](/ewr/eng/how-iewr-works/) explains the working arrangement.
+[Try EWR S34](/ewr/eng/try/) covers download, startup, and getting started on your own task. [How EWR S34 works](/ewr/eng/how-iewr-works/) explains the working arrangement.
 
-## Where to use EWR S3S4 {#where-to-use-iewr}
+## Where to use EWR S34 {#where-to-use-iewr}
 
 - **Apps, websites, and automation.** Create and improve software, with working code, interfaces, tests, documentation, and run instructions.
 - **Research and decisions.** Investigate questions and data, test hypotheses, run calculations, and prepare a reasoned choice.
@@ -37,13 +37,13 @@ Project materials, decisions, results, checks, and unfinished work are kept in t
 
 ## Who does what {#who-does-what}
 
-You can ask EWR S3S4 to deliver a result or work alongside it to explore options, discuss methods, and take part in the work. You set the goals, make the key decisions, and judge whether the result fits your task.
+You can ask EWR S34 to deliver a result or work alongside it to explore options, discuss methods, and take part in the work. You set the goals, make the key decisions, and judge whether the result fits your task.
 
-Within the scope of the assignment, EWR S3S4 determines what needs doing, chooses methods, organizes the work, and checks the result.
+Within the scope of the assignment, EWR S34 determines what needs doing, chooses methods, organizes the work, and checks the result.
 
-Whether EWR S3S4 can complete a given task depends on the expertise, input data, tools, and authority available to it.
+Whether EWR S34 can complete a given task depends on the expertise, input data, tools, and authority available to it.
 
-[Working with EWR S3S4: Skills for Engineers and Team Leads](/ewr/eng/try/advanced/) · [How EWR S3S4 works](/ewr/eng/how-iewr-works/)
+[Working with EWR S34: Skills for Engineers and Team Leads](/ewr/eng/try/advanced/) · [How EWR S34 works](/ewr/eng/how-iewr-works/)
 
 ## GEO CRM case study: sales, stock, and liquidity
 

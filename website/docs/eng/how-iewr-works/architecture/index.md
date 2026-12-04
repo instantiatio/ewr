@@ -2,7 +2,7 @@
 
 Two ArchiMate diagrams show the iEWR boundary and the connections between its functions. Two scenarios show how the agent responds to a user action or to a change identified while checking a result.
 
-This album documents iEWR 7.0.8. For EWR S3S4 8.0.5, see the [current architecture](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/ARCHITECTURE.json).
+This album documents iEWR 7.0.8. For EWR S34 8.0.6, see the [current architecture](https://github.com/instantiatio/ewr-s34/blob/8.0.6/ARCHITECTURE.json).
 
 [Open the full ArchiMate album (PDF, 14 pages)](iEWR-7.0.8-ArchiMate-Architecture-EN.pdf)
 
@@ -51,4 +51,4 @@ A message, new file, or decision can introduce a new assignment, affect ongoing 
 - A **dotted arrow (Access)** shows access to an object. An arrow toward the function means read access. An arrow toward the object means write access. Arrows in both directions mean read and write access.
 - A **solid arrow with a dot at its start (Assignment)** connects the performer to a function. A **solid arrow with an open arrowhead (Serving)** shows what provides the means to perform a function.
 
-[Open the full ArchiMate album (PDF, 14 pages)](iEWR-7.0.8-ArchiMate-Architecture-EN.pdf) · [Return to How EWR S3S4 works](../index.md#functional-architecture)
+[Open the full ArchiMate album (PDF, 14 pages)](iEWR-7.0.8-ArchiMate-Architecture-EN.pdf) · [Return to How EWR S34 works](../index.md#functional-architecture)

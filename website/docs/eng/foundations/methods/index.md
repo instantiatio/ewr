@@ -1,6 +1,6 @@
 # FPF, Dynamic Method Generation, and MethodPack
 
-Engineering work needs a suitable way of obtaining the result. In EWR S3S4, **FPF supplies general methodology, DMG obtains the method needed for the task, and MethodPack preserves the applied repertoire**.
+Engineering work needs a suitable way of obtaining the result. In EWR S34, **FPF supplies general methodology, DMG obtains the method needed for the task, and MethodPack preserves the applied repertoire**.
 
 ## What FPF contributes
 
@@ -54,4 +54,4 @@ Methodology also consumes effort: finding and interpreting sources, preserving d
 
 People retain goals, value judgments, and undelegated decisions. Methods help organize the work; their presence does not supply missing data, tools, or authority.
 
-[How EWR S3S4 works](/ewr/eng/how-iewr-works/) · [Method catalog](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/METHOD_CATALOG.md) · [Original FPF](https://github.com/ailev/FPF) · [Русский](/ewr/ru/foundations/methods/)
+[How EWR S34 works](/ewr/eng/how-iewr-works/) · [Method catalog](https://github.com/instantiatio/ewr-s34/blob/8.0.6/docs/METHOD_CATALOG.md) · [Original FPF](https://github.com/ailev/FPF) · [Русский](/ewr/ru/foundations/methods/)

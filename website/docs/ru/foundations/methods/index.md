@@ -1,6 +1,6 @@
 # FPF, Dynamic Method Generation и MethodPack
 
-Инженерной работе нужен подходящий способ получения результата. В EWR S3S4 **FPF предоставляет общую методологию, DMG получает необходимый для задачи метод, а MethodPack сохраняет прикладной репертуар**.
+Инженерной работе нужен подходящий способ получения результата. В EWR S34 **FPF предоставляет общую методологию, DMG получает необходимый для задачи метод, а MethodPack сохраняет прикладной репертуар**.
 
 ## Что добавляет FPF
 
@@ -54,4 +54,4 @@ FPF помогает различать систему и её описание,
 
 За человеком остаются цели, оценка ценности и неделегированные решения. Методы помогают организовать работу; их наличие не предоставляет недостающих данных, инструментов или полномочий.
 
-[Как устроена EWR S3S4](/ewr/ru/how-iewr-works/) · [Каталог методов](https://github.com/instantiatio/ewr-s3s4/blob/8.0.5/docs/METHOD_CATALOG.md) · [Оригинал FPF](https://github.com/ailev/FPF) · [English](/ewr/eng/foundations/methods/)
+[Как устроена EWR S34](/ewr/ru/how-iewr-works/) · [Каталог методов](https://github.com/instantiatio/ewr-s34/blob/8.0.6/docs/METHOD_CATALOG.md) · [Оригинал FPF](https://github.com/ailev/FPF) · [English](/ewr/eng/foundations/methods/)

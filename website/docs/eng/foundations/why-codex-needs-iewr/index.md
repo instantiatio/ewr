@@ -86,7 +86,7 @@ EWR shifts much of the work of organizing AI to AI itself. **Your engineering ju
 
 How much this approach affects cost and quality relative to other ways of organizing Codex remains to be established on comparable practical tasks.
 
-You can try this approach in [EWR S3S4 8.0.5](/ewr/eng/try/).
+You can try this approach in [EWR S34 8.0.6](/ewr/eng/try/).
 
 ---
 

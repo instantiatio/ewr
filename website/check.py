@@ -87,7 +87,7 @@ def check(site):
                 errors.append(f'{file}: presentation changed content or its order')
             if not any(urlsplit(urljoin(expected, link.get('href', ''))).path == f'/ewr/{locale}/how-iewr-works/'
                        for link in doc.select('header .desktop-nav a')):
-                errors.append(f'{file}: How EWR S3S4 works missing from main navigation')
+                errors.append(f'{file}: How EWR S34 works missing from main navigation')
             if not doc.select_one('header .site-search-button') or not doc.select_one('.md-search[data-md-component="search"]'):
                 errors.append(f'{file}: missing native search')
             if not doc.select_one('header .site-menu-button[for="__drawer"]'):

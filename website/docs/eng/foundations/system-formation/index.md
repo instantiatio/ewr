@@ -50,6 +50,6 @@ The hypothesis calls for project comparisons that account for result fitness, to
 
 ## Place in Instantiatio
 
-[AI-native-first](/ewr/eng/foundations/ai-native-first/) provides principles for organizing activity. System Formation explains how the system determines the necessary work. [EWR](/ewr/eng/foundations/ewr/) provides the supporting environment. In EWR S3S4, AI uses context, methods, tools, and feedback to organize and perform that work on a person's assignment.
+[AI-native-first](/ewr/eng/foundations/ai-native-first/) provides principles for organizing activity. System Formation explains how the system determines the necessary work. [EWR](/ewr/eng/foundations/ewr/) provides the supporting environment. In EWR S34, AI uses context, methods, tools, and feedback to organize and perform that work on a person's assignment.
 
-[Try EWR S3S4](/ewr/eng/try/) · [How EWR S3S4 works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/foundations/system-formation/)
+[Try EWR S34](/ewr/eng/try/) · [How EWR S34 works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/foundations/system-formation/)
