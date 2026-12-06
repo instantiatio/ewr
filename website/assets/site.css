@@ -52,6 +52,16 @@ body { background:var(--paper); color:var(--ink); font:16px/1.65 var(--sans); }
 .home-content .hero-actions .md-button { display:flex; justify-content:space-between; align-items:center; background:var(--ice); color:#062958; border:1px solid transparent; margin:0; border-radius:0; padding:16px 23px; font-weight:650; }
 .home-content .hero-actions .md-button:hover { background:white; color:#062958; }
 .md-typeset .hero h1 { color:white; margin:0; }
+.hero-heading h1 { --second-line-shift:-.23em; }
+.hero-heading h1:lang(ru) { --second-line-shift:-.36em; }
+.hero-heading h1 > br { display:none; }
+.hero-heading h1 > span {
+  display:block;
+  margin-block-start:var(--second-line-shift);
+}
+@media(max-width:680px) {
+  .hero-heading h1 > span { margin-block-start:calc(var(--second-line-shift) - .03em); }
+}
 .md-typeset .home-section h2 { color:var(--ink); margin:0; }
 .home-content .section-body > ul { list-style:none; margin:0; padding:0; }
 .home-content .section-body > ul > li { margin:0; }
