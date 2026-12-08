@@ -67,6 +67,7 @@ Explore the ideas behind the work whenever you want to go deeper:
 - [System Formation](/ewr/eng/foundations/system-formation/)
 - [Engineering Work Runtime](/ewr/eng/foundations/ewr/)
 - [Dynamic Engram Control (DEC)](/ewr/eng/foundations/dec/)
+- [Intellectual Work Engineering (IWE)](/ewr/eng/foundations/iwe/)
 
 Further reading — [FPF and Dynamic Method Generation](/ewr/eng/foundations/methods/).
 

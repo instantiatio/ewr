@@ -67,6 +67,7 @@ EWR S34 самостоятельно организует, выполняет и
 - [System Formation](/ewr/ru/foundations/system-formation/)
 - [Engineering Work Runtime](/ewr/ru/foundations/ewr/)
 - [Dynamic Engram Control (DEC)](/ewr/ru/foundations/dec/)
+- [Инженерия интеллектуальной деятельности (IWE)](/ewr/ru/foundations/iwe/)
 
 Дополнительно о методах — [FPF и Dynamic Method Generation](/ewr/ru/foundations/methods/).
 

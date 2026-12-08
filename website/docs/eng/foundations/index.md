@@ -7,6 +7,7 @@ The ideas behind Instantiatio and EWR S34 are available here for deeper reading.
 - [System Formation](/ewr/eng/foundations/system-formation/) — how the system's purpose and state determine the necessary work.
 - [Engineering Work Runtime](/ewr/eng/foundations/ewr/) — the environment supporting organization, execution, checking, and continuation.
 - [DEC — managing experience and attention in the Cognitive Symbiote](/ewr/eng/foundations/dec/) — how to use experience from earlier tasks and when to involve the person.
+- [Intellectual Work Engineering (IWE)](/ewr/eng/foundations/iwe/) — how to organize work with AI and assess it by the quality of the result and the total cost of obtaining it.
 - [FPF, Dynamic Method Generation, and MethodPack](/ewr/eng/foundations/methods/) — obtaining methods and preserving useful experience.
 - [Why Codex needs EWR](/ewr/eng/foundations/why-codex-needs-iewr/) — how EWR organizes the agent’s work using methods and project context.
 
