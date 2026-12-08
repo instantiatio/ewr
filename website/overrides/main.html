@@ -19,10 +19,18 @@
         <a class="back-link" href="{{ locale_root }}foundations/">{{ 'Foundations' if locale == 'eng' else 'Основания' }} ↗</a>
         <p class="rail-label">{{ 'Foundations' if locale == 'eng' else 'Основания' }}</p>
         <nav class="foundation-nav" aria-label="{{ 'Foundations' if locale == 'eng' else 'Основания' }}">
-          {% for item in foundation_navigation %}
+          {% for item in foundation_navigation if item.is_page %}
             <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}><span aria-hidden="true">{{ '%02d' | format(loop.index) }}</span>{{ item.title }}</a>
           {% endfor %}
         </nav>
+        {% for group in foundation_navigation if group.is_section %}
+          <p class="rail-label toc-label">{{ group.title }}</p>
+          <nav class="foundation-nav additional-reading" aria-label="{{ group.title }}">
+            {% for item in group.children %}
+              <a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+            {% endfor %}
+          </nav>
+        {% endfor %}
       {% endif %}
       {% if content_sections %}
         <p class="rail-label toc-label">{{ lang.t('toc') }}</p>

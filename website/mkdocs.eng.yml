@@ -29,6 +29,7 @@ nav:
       - Engineering Work Runtime: foundations/ewr/index.md
       - Dynamic Engram Control: foundations/dec/index.md
       - Intellectual Work Engineering: foundations/iwe/index.md
-      - FPF, DMG & MethodPack: foundations/methods/index.md
-      - Why Codex needs EWR: foundations/why-codex-needs-iewr/index.md
+      - Further reading:
+        - FPF, DMG & MethodPack: foundations/methods.md
+        - Why Codex needs EWR: foundations/why-codex-needs-iewr.md
   - About: about/index.md

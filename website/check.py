@@ -75,6 +75,8 @@ def check(site):
             if doc.html.get('lang') != code:
                 errors.append(f'{file}: wrong HTML language')
             source = ROOT / 'docs' / locale / path / 'index.md'
+            if not source.is_file():
+                source = source.parent.with_suffix('.md')
             text = re.sub(r'^---\n.*?\n---\n', '', source.read_text(), count=1, flags=re.S)
             original = BeautifulSoup(markdown.markdown(text, extensions=['attr_list', 'tables', 'fenced_code', 'toc']), 'html.parser')
             article = BeautifulSoup(str(doc.select_one('.md-content article')), 'html.parser')
