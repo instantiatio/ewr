@@ -2,7 +2,7 @@
 
 *From engineering intelligence to engineering intellectual work*
 
-[Русский](../ru/intellectual-work-engineering.md) · [Russian edition used for this translation](https://github.com/instantiatio/ewr/blob/28d9569d81e028f9f80468035d900688a867a7d7/foundations/ru/intellectual-work-engineering.md)
+[Русский](../ru/intellectual-work-engineering.md) · [Russian edition used for this translation](https://github.com/instantiatio/ewr/blob/10a46e10a10581f8375afb45e75fefad520488ff/foundations/ru/intellectual-work-engineering.md)
 
 We follow advances in language models, compare benchmark scores and discuss architectures, parameter counts and reasoning ability. We pay much less attention to how we organize the work we do with the intelligence already available to us.
 
@@ -202,22 +202,3 @@ The economics resemble those of processors and programs. Few can build models, w
 When the environment takes on the work of the harness and AI organizes the activity, you no longer have to be the harness. You still determine the intent and the criteria for fitness, and you retain the authority to accept the result.
 
 **Intellectual capacity is a resource. The organization of intellectual work is the subject of engineering. Creating value is its purpose.**
-
-## Glossary
-
-- **LLM (Large Language Model)** — a language model that performs an intellectual transformation of its context.
-- **Harness** — the environment that organizes an LLM’s work by forming the context, connecting tools and managing the use of inference outputs.
-- **LLM agent** — a system that brings an LLM and a harness together to perform intellectual work.
-- **Agent Skills** — a way to give an agent reusable instructions, scripts and resources for professional work.
-- **Representational transformation** — a change in how a task is represented that alters the nature of the work and the abilities it requires.
-- **Cognitive scaffolding** — external structures and resources that support and guide intellectual work.
-- **Minimal sufficiency** — the principle of moving a function into the external environment when its benefits justify its costs.
-- **Methodological capital** — an accumulated repertoire of methods whose reuse makes intellectual work more effective.
-- **FPF (First Principles Framework)** — a repertoire of general principles and methods of engineering thought.
-- **DPF (Domain Principles Framework)** — a repertoire of principles and methods for work in a particular field.
-- **WEP** — principles of writing and editing, an example of a domain methodology.
-- **EWR (Engineering Work Runtime)** — a class of agent environments for organizing and carrying out engineering work with AI, domain methods and feedback.
-- **EWR S34 (Instantiatio Engineering Work Runtime S34)** — a research implementation of EWR.
-- **MethodPack** — a repertoire of domain methods available to AI to select and combine according to the task.
-- **Instantiatio** — the unfolding of intent through a model and activity into a working result that can be verified.
-- **Intellectual Work Engineering** — the design and improvement of ways to organize intellectual work.
