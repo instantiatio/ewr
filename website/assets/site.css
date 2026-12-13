@@ -224,17 +224,47 @@ label[role=button]:focus-visible { outline:3px solid #2879e7; outline-offset:5px
 
 .foundation-nav.additional-reading a { display:block; }
 
-/* Keep the two IWE columns visible together, including on narrow screens. */
-.prose:has(> .iwe-title) table:not([class]) {
+/* Keep the Foundations comparisons legible at the width of the article. */
+:is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"], [data-site-page="foundations/iwe/"]) .prose table:not([class]) {
   display:table;
   min-width:0;
   font-size:clamp(13px, 1.1vw, 15px);
 }
 @media(max-width:680px) {
   .prose .iwe-title:lang(ru) { font-size:min(39px, 10vw); }
-  .prose:has(> .iwe-title) .md-typeset__table { padding-inline:0; }
-  .prose:has(> .iwe-title) table:not([class]) :is(th,td) {
+  :is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"], [data-site-page="foundations/iwe/"]) .prose .md-typeset__table { padding-inline:0; }
+  [data-site-page="foundations/iwe/"] .prose table:not([class]) :is(th,td) {
     padding:10px 6px;
     overflow-wrap:anywhere;
   }
+  /* Group each principle or component with its description and keep the original headers. */
+  :is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"]) .prose table:not([class]) thead {
+    position:absolute;
+    width:1px;
+    height:1px;
+    clip-path:inset(50%);
+    overflow:hidden;
+  }
+  :is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"]) .prose table:not([class]) :is(tbody,tr,td) {
+    display:block;
+    padding:0;
+    border:0;
+  }
+  :is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"]) .prose table:not([class]) td {
+    padding:0 12px 14px;
+    font-size:15px;
+  }
+  :is([data-site-page="foundations/ewr/"], [data-site-page="foundations/ai-native-first/"]) .prose table:not([class]) td:first-child {
+    background:#e7edf4;
+    font-weight:650;
+    padding:8px 12px;
+  }
+  [data-site-page="foundations/ewr/"] .prose table:not([class]) td+td { padding-top:8px; }
+  [data-site-page="foundations/ai-native-first/"] .prose table:not([class]) td:nth-child(2) {
+    font-size:13px;
+    color:var(--muted);
+    padding:8px 12px 4px;
+  }
+  [data-site-page="foundations/ai-native-first/"] td:nth-child(2)::before { content:"Roots · "; }
+  [data-site-page="foundations/ai-native-first/"]:lang(ru) td:nth-child(2)::before { content:"Истоки · "; }
 }

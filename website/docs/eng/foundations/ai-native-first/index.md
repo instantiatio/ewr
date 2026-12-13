@@ -1,119 +1,141 @@
 # Nine AI-native-first principles
 
-*Principles edition: 1.1.*
+*Foundational text · Edition 1.3 · 28 November 2026*
 
 [Full text (edition 1.3)](https://github.com/instantiatio/ewr/blob/main/foundations/eng/ai-native-first.md)
 
-**AI-native-first** is an approach to designing activity around the capabilities of artificial intelligence. It reconsiders which functions are necessary, who should perform them, and how to obtain the result.
+**AI performs intellectual work nondeterministically.** Under the same observable conditions, it can carry out the same assignment in different ways and produce results of varying quality.
 
-The approach combines independent intellectual execution by AI, checking results, and human control over goals, authority, and consequential decisions. The nine principles describe complementary aspects of this organization of activity; they do not rank the importance of its functions.
+**AI can be asked to work out how to solve a problem.** This is especially valuable when the goal is clear and the way to reach it has yet to be found. Such an assignment makes sense if the AI can investigate the task, choose a suitable method, check an intermediate result and use what it finds to decide how to proceed. The context of the task and accumulated experience help it make that choice.
 
-## Principles and intellectual roots
+**AI-native-first** is an approach to designing activities that starts from an understanding of the capabilities and limitations of artificial intelligence. It calls for a fresh look at which functions the goal requires and who should perform them. A person sets the goal and chooses which decisions to delegate to AI and which to retain. Whatever permissible method the person or AI doing the work chooses, the result is checked for the properties that matter to its intended use.
 
-| Principle | Intellectual roots | Meaning in AI-native-first work |
+The nine principles complement one another. They begin with intent and choice, move on to the organization of work, and conclude with the environment and feedback.
+
+## The nine principles and their intellectual roots {#principles-and-intellectual-roots}
+
+| Principle | Intellectual roots | What it means for AI-native-first work |
 |---|---|---|
-| Teleology | Aristotle; philosophy of purpose | The goal determines the organization of activity |
-| Axiology | Philosophy of values | Evaluation and choice guide the creation and realization of alternatives |
-| Human agency | Philosophy of action and autonomy | People retain the right to determine goals, delegation bounds, and decisions |
-| Presumption of AI execution | AI-native approaches; engineering of autonomous systems | Consider AI as the default performer of intellectual work |
-| Functionalism | Functional analysis; systems engineering | Preserve necessary functions rather than familiar procedures and roles |
-| Subsidiarity | Political and social philosophy; control theory | Delegate work and decisions to the lowest sufficient level |
-| Verifiability | Epistemology; philosophy of science | Establish fitness through checks and evidence appropriate to the intended use |
-| Adaptivity | Cybernetics; control theory | Feedback changes work, methods, and, when necessary, criteria and goals |
-| Cognitive ergonomics | Cognitive science; engineering psychology | Preserve human attention for decisions that need it |
+| **1. Teleology** | Aristotle, the philosophy of purpose | The goal determines how work is organized. |
+| **2. Axiology** | Philosophy of value | Evaluation and choice guide the creation of alternatives and the work of putting them into practice. |
+| **3. Human agency** | Philosophy of action and autonomy | People set goals, criteria for choosing among alternatives, and limits on delegation. |
+| **4. Presumption of AI execution** | AI-native approaches, autonomous systems engineering | The first option we consider for intellectual work is to assign it to AI. |
+| **5. Functionalism** | Functional analysis, systems engineering | Retain the necessary functions when procedures and roles change. |
+| **6. Subsidiarity** | Political and social philosophy, control theory | Whoever takes on the assignment works and makes decisions independently within its scope for as long as they can deliver the required result at acceptable cost and risk. |
+| **7. Verifiability** | Epistemology, philosophy of science | Establish fitness for use by checking the properties that matter for that use. |
+| **8. Adaptivity** | Cybernetics, control theory | Whoever does the work adjusts it in response to feedback. Only those with the relevant authority may revise goals and criteria. |
+| **9. Cognitive ergonomics** | Cognitive science, engineering psychology | The environment preserves human attention for decisions that require human involvement. |
 
-These roots identify relationships between ideas, not equivalence to the named theories. “Presumption of AI execution” is an author-defined formulation.
+The second column identifies the ideas and traditions associated with each principle. “Presumption of AI execution” is the author's term for the fourth principle.
 
 ## I. Intent and choice
 
-### 1. Teleology: the goal determines the organization of activity
+*What is worth doing, and to what end?*
 
-Start with the desired result, its purpose, criteria of achievement, and constraints. These determine the necessary work, its composition, and ways of performing it. Existing processes, roles, and tools do not by themselves justify continuing an activity.
+### 1. Teleology — the goal determines how work is organized {#1-teleology-the-goal-determines-the-organization-of-activity}
 
-Choose ways of reaching the goal with regard to result quality, consequences, and total costs. New knowledge may require refinement of the goal and the conditions for achieving it.
+First establish what result is needed, how it will be used, which criteria it will be assessed against and what constraints apply. On that basis, decide what work to do and how to do it. An existing process is worth continuing for as long as it is needed to reach the goal or meet an obligation.
 
-### 2. Axiology: evaluation and choice guide the creation of alternatives
+In choosing how to reach a goal, consider the quality of the result, the consequences and the total cost. New information may call for a more precise statement of the goal and the conditions for achieving it.
 
-Creating alternatives and deciding which deserve realization are different functions. Creation expands the possible solutions. Evaluation relates them to the result's value, criteria, constraints, and consequences.
+### 2. Axiology — evaluation and choice guide the creation of alternatives
 
-When AI reduces the cost of generating alternatives, their number may grow. Quantity does not determine which are needed. Evaluation and choice guide further inquiry, development, and realization; they do not replace or diminish that work.
+Creating alternatives widens the choice. Evaluation examines what each alternative could achieve, how valuable that result would be and what consequences might follow. The criteria and constraints inform the decision about which alternatives are worth developing and putting into practice.
 
-AI can investigate alternatives, assess consequences, and help reconsider criteria. Consequential choices remain with whoever holds the corresponding authority.
+When AI reduces the cost of generating alternatives, more may emerge. Evaluation also guides the search that follows. It may show that an existing proposal is worth refining or that another possibility is worth exploring.
 
-### 3. Human agency: people determine goals and bear responsibility
+AI can investigate alternatives, assess consequences and help reconsider criteria. Consequential choices remain with whoever has the authority to make them.
 
-People retain the right to determine and revise goals, choice criteria, and delegation bounds. AI may propose goals, alternatives, and assessments. Reasoning ability does not confer authority to change an assignment or its acceptable risk.
+### 3. Human agency — people set goals and bear responsibility {#3-human-agency-people-determine-goals-and-bear-responsibility}
 
-Responsibility requires access to the grounds of consequential decisions, necessary information, and the ability to intervene within one's authority. A person need not perform every operation or check personally.
+People retain the right to set and revise goals, selection criteria and the limits of delegation. AI may propose goals, alternatives and assessments. The ability to reason gives it no authority to change the assignment or the level of acceptable risk on its own.
 
-**The ability to perform work and the right to determine its goals are distinct.**
+To take responsibility, people must be able to understand the reasons for consequential decisions, obtain the information they need and intervene within their authority. They need not personally carry out every action or perform every check.
 
-## II. Organization of activity
+**The ability to do the work and the right to set its goals are distinct.**
 
-### 4. Presumption of AI execution: AI as the default performer
+## II. Organization of work {#ii-organization-of-activity}
 
-When designing intellectual activity, consider execution by AI first. Assign work to it when its capabilities and means are sufficient for the required quality, costs and risks are acceptable, and the necessary actions are permitted.
+*How work is defined and carried out*
 
-People may choose collaboration, perform particular actions themselves, or involve a specialist for a substantive reason. Functions are allocated according to the task and execution conditions rather than a familiar structure of job titles.
+### 4. Presumption of AI execution — assigning work to AI is the first option we consider {#4-presumption-of-ai-execution-ai-as-the-default-performer}
 
-**AI is the default performer of intellectual work when the necessary conditions are provided.**
+Before assigning intellectual work to AI, determine whether its capabilities and the means available to it are sufficient to produce a result of the required quality. Also check whether the necessary actions are permitted and whether the costs and risks are acceptable.
 
-### 5. Functionalism: preserve functions rather than familiar ways of performing them
+The task and the conditions under which it will be carried out determine who should do the work. A person may work alongside AI, take on part of the work or bring in a specialist if the task calls for that expertise.
 
-When changing the organization of activity, preserve functions needed for the result. Previous roles, stages, documents, and approvals may change. Mandatory constraints, checking, and responsibility remain in force.
+**The first option we consider for intellectual work is to assign it to AI.**
 
-Select methods and work according to the situation. Reuse an adequate existing result. Remove actions that add nothing to the result or obligations. Work ends when the assigned result is sufficient and the relevant obligations are fulfilled.
+### 5. Functionalism — retain the necessary functions when ways of working change {#5-functionalism-preserve-functions-rather-than-familiar-ways-of-performing-them}
 
-This also applies to AI environments. If a function is already adequately provided by the model, a domain method, or an existing tool, a new software mechanism is not needed for its own sake.
+When reorganizing work, retain the functions needed to produce the result. Earlier roles, stages, documents and approvals may change. Binding constraints, required checks and responsibilities still apply.
 
-**Preserve necessary functions, not historically established ways of performing them.**
+Choose the methods and the work to be done according to the situation. Reuse an existing result if it suits the current task. Omit actions that serve neither the result nor an obligation. The work is complete when the result is fit for its purpose and all associated obligations have been fulfilled.
 
-### 6. Subsidiarity: independence at a sufficient level
+The same principle applies to the design of AI environments. Before adding a software mechanism, check whether the model, a domain-specific method or an available tool already provides the necessary function.
 
-Delegate work and decisions to a performer capable of obtaining the required result within the bounds of authority, costs, and risks. Intervention by a higher level needs a reason rather than serving to confirm every operation.
+**We retain the necessary functions and choose how to perform them according to the task.**
 
-AI can choose methods, make plans, and act within the assignment. People participate where their competence, authority, or an undelegated decision is needed. Software provides technical limits that cannot reliably be maintained by an instruction to the agent alone.
+### 6. Subsidiarity — independence within the assignment {#6-subsidiarity-independence-at-a-sufficient-level}
 
-While one part awaits a person's decision, independent authorized work can continue.
+Assign the work to a person or AI capable of delivering the required result within the specified limits of authority, cost and risk. Within those limits, whoever takes on the work makes decisions independently. Bring in another participant when progress requires that participant's capabilities or authority.
 
-**Independence is determined by capability, authority, and consequences, rather than a desire to exclude people.**
+AI may independently choose methods, make plans and act within the assignment. Involve a person when the work requires their knowledge, their authority or a decision they have reserved for themselves. If an instruction to the agent is insufficient to enforce a constraint reliably, enforce it through software.
+
+While a person is making a decision, whoever is doing the work can continue with authorized actions that do not depend on that decision.
+
+**Whoever takes on the assignment works and makes decisions independently within its scope for as long as they can deliver the required result at acceptable cost and risk.**
 
 ## III. Environment and feedback
 
-### 7. Verifiability: results need appropriate checking
+*How to check results, adjust the work and conserve human attention*
 
-A persuasive explanation, a coherent model, or a successful operation does not by itself establish fitness for use. Checks must establish the properties on which the intended use relies.
+### 7. Verifiability — establish that the result is fit for use {#7-verifiability-results-need-appropriate-checking}
 
-The depth and independence of checking depend on the task and the consequences of error. Repeated work may need statistical quality controls. Critical constraints and irreversible actions need stronger guarantees, with technical measures selected for the actual conditions and consequences.
+A persuasive explanation, a coherent model or a successful operation is insufficient on its own to establish that the result is fit for use. Checks must provide evidence about the particular properties that the intended use relies on.
 
-AI can perform checks but must not arbitrarily change its own evaluation criteria. Checking grounds and the right to accept a result must match the assignment and current authority.
+The task and the consequences of a possible error determine how thorough the checks must be and how independently they must be carried out. If consistent quality matters when the work is repeated, assess it across a series of comparable results. Use statistical methods where needed. Critical constraints and irreversible actions require stronger safeguards. Choose technical measures in light of the conditions of the task and the consequences of an error.
 
-**Trust in a performer does not replace evidence of result fitness.**
+AI can check the result against the criteria of the assignment. The right to revise a criterion or accept the result depends on authority. Performing the check confers neither right.
 
-### 8. Adaptivity: feedback changes activity
+**We establish fitness for use through evidence about the properties that matter to the intended use.**
 
-Intent, action, observation, and correction form a loop of interaction with reality. Compare the result with the required properties and constraints. Discrepancies provide grounds for changing further work.
+### 8. Adaptivity — feedback changes the work {#8-adaptivity-feedback-changes-activity}
 
-The response may require a new check, a different method, revised actions, reduced independence, or a stop to dependent work. Significant new information may justify changes to criteria and goals by the person or performer authorized to make them.
+After acting, the person or AI doing the work compares the result with the goal, criteria and constraints. If there is a discrepancy, they determine what needs to change.
 
-Feedback helps detect the consequences of errors and prevent uncontrolled continuation on faulty grounds. It does not guarantee error-free execution.
+Sometimes it is enough to repeat a check or change the method. Other situations call for revising the plan, limiting the independence of the person or AI doing the work, or pausing actions that depend on a disputed result. If new information calls a criterion or the goal itself into question, revision is a matter for whoever has the relevant authority.
 
-**Results and new information change subsequent work and, when necessary, its grounds.**
+Feedback cannot guarantee freedom from error. It should help reveal the consequences of errors and prevent work from continuing unchecked on faulty grounds.
 
-### 9. Cognitive ergonomics: attention as a limited resource
+**We use results and new information to adjust our work within the limits of our authority.**
 
-Human attention is limited. As AI capabilities expand, attention may constrain the selection of directions, evaluation of results, and consequential decisions.
+### 9. Cognitive ergonomics — attention as a limited resource
 
-The environment should help recover context, organize authorized work, and present the information needed for a person's decision. It need not display every technical operation or continually involve the person in the performer's internal organization.
+The more work AI can do, the more important it becomes to consider the attention a person will need to choose a direction, assess a result and make a decision.
 
-Minimizing questions at any cost is not the aim. Preserve human participation where it matters to result value, authority, risk, and responsibility.
+The environment should help restore context, organize work within the scope of the assignment and give people the information they need in time to make a decision. For example, if the next step requires giving AI more authority, the person deciding needs to know why and what the consequences might be. Details of individual operations are relevant to the extent that they affect that choice.
 
-**Preserve human attention for the decisions that need it.**
+Involving a person is justified when the value of the result, the level of acceptable risk or a decision for which they are responsible depends on their participation.
 
-## Working formulation
+**The environment should preserve human attention for decisions that need it.**
 
-The goal determines the organization of activity. Evaluation and choice guide creation and realization. AI is considered the default intellectual performer, while people retain control over goals, delegation, and consequential decisions. Results are checked; feedback changes the work. The environment supports this activity without spending human attention unnecessarily.
+## In brief {#working-formulation}
 
-The fitness of a particular arrangement depends on result quality, acceptable consequences, and the full cost of obtaining the result. The general principle is **the greatest justified independence of the performer, with the necessary control over results and consequences**.
+The goal determines what work is needed. Assessing value, constraints and consequences helps determine which alternatives to develop. People set the goals, the criteria and the limits of delegation.
+
+The first option we consider for intellectual work is to assign it to AI. Retain the necessary functions and choose how to perform them according to the task. Whoever takes on the assignment acts independently within its scope for as long as they can deliver the required result at acceptable cost and risk.
+
+Establish fitness for use by checking the properties that matter for that use. Whoever does the work adjusts it in response to feedback, within the limits of their authority. The environment helps people focus on decisions that require their involvement.
+
+**Those entrusted with the work are given as much independence as their capabilities and the conditions of the task justify.** Take into account the quality of the result, the full cost of obtaining it and whether the consequences are acceptable. Whatever the degree of delegation, retain the ability to check the result and control the consequences.
+
+## How the principles relate to the other foundations
+
+The [Instantiatio](/ewr/eng/foundations/instantiatio/) programme explores how to turn an intent into a working result. [System Formation](/ewr/eng/foundations/system-formation/) helps determine what work is needed now, given the system’s purpose and current state. [Engineering Work Runtime](/ewr/eng/foundations/ewr/) describes the class of environments in which an agent can organize and carry out that work.
+
+Which parts of that work can we entrust to AI? In the example from [Intellectual Work Engineering](/ewr/eng/foundations/iwe/), the same model writes a program to total the value of orders and devises a test that reveals double counting.
+
+The fourth principle distinguishes two decisions. We consider AI first. Whether we assign it the work depends on whether the necessary conditions are met. [DEC](/ewr/eng/foundations/dec/#how-experience-is-stored) shows how refining this principle suggested a way to check what gets lost when we shorten other rules.
 
 [Try EWR S34](/ewr/eng/try/) · [Foundations](/ewr/eng/foundations/) · [Русский](/ewr/ru/foundations/ai-native-first/)

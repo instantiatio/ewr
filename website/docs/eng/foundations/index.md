@@ -1,11 +1,11 @@
 # Foundations
 
-The ideas behind Instantiatio and EWR S34 are available here for deeper reading. You can go directly to [Try EWR S34](/ewr/eng/try/) and return to these materials as questions arise.
+How does the path from an idea to a working system change when AI can organize the work as well as carry it out? Six articles explore this question from different angles. Start with any of them or [try EWR S34](/ewr/eng/try/) right away.
 
-- [Instantiatio](/ewr/eng/foundations/instantiatio/) — how intent becomes a working result through models, activity, and checking.
-- [Nine AI-native-first principles](/ewr/eng/foundations/ai-native-first/) — goals, value, human agency, independent execution, and feedback.
+- [Instantiatio](/ewr/eng/foundations/instantiatio/) — how people and AI think together, put ideas into practice and reconsider goals in light of the results.
+- [Nine AI-native-first principles](/ewr/eng/foundations/ai-native-first/) — what to delegate to AI, which decisions to retain and how to assess the result.
 - [System Formation](/ewr/eng/foundations/system-formation/) — how the system's purpose and state determine the necessary work.
-- [Engineering Work Runtime](/ewr/eng/foundations/ewr/) — the environment supporting organization, execution, checking, and continuation.
+- [Engineering Work Runtime](/ewr/eng/foundations/ewr/) — how an engineering environment helps people and AI carry out an assignment, check the result and resume work after a break.
 - [DEC — managing experience and attention in the Cognitive Symbiote](/ewr/eng/foundations/dec/) — how to use experience from earlier tasks and when to involve the person.
 - [Intellectual Work Engineering (IWE)](/ewr/eng/foundations/iwe/) — how to organize work with AI and assess it by the quality of the result and the total cost of obtaining it.
 

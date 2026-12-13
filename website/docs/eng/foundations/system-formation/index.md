@@ -1,55 +1,63 @@
 # System Formation
 
-**System Formation is an engineering approach in which understanding a system's purpose, use, and current state determines the work needed to create or change it.**
+A sculptor roughs out a figure, steps back and studies its proportions. Up close, it seemed time to work on the details. From a distance, the sculptor sees the outline needs work first. Sometimes the material itself suggests a solution the sculptor never envisaged.
 
-[Full text](https://github.com/instantiatio/ewr/blob/main/foundations/eng/system-formation.md)
+**System Formation is an engineering approach in which our understanding of the system as a whole — its purpose, use and current state — guides how we choose and revise the work.**
 
-The system may be an application, a physical product, an organization, or another engineered result. Its emerging state determines which contribution is needed next.
+[Read the full essay](https://github.com/instantiatio/ewr/blob/main/foundations/eng/system-formation.md)
 
 ## Work follows the system
 
-An intention rarely contains a complete design. Requirements become clearer, architectural choices emerge, working parts reveal dependencies, and checks supply new information. Both the system and the way of creating it take shape during the work.
+Whether we’re building an application, a physical product or an organization, we rarely start with a complete design. As we discover how people will use it, we refine the requirements and architecture. Early prototypes reveal hidden dependencies. The system and our methods take shape together.
 
-Plans, specifications, and task lists help coordinate that work. They are created and revised when needed. A discovery may require a different method or make a planned task unnecessary. Where a sufficient solution already exists, using it can be the right contribution.
+Suppose a trial makes one planned task redundant and exposes a gap in the team’s expertise. It may be time to revise the plan and bring in a specialist.
 
-Iteration alone does not define System Formation. The distinguishing question is how work is selected: what does the system need now to serve its intended use?
+Many approaches use iteration. System Formation asks a particular question after each significant discovery. **What does the system need now to serve its purpose?**
 
 ## Whole engineering context
 
-A system's properties and dependencies are distributed across requirements, models, code, physical components, decisions, and observations. A whole engineering context connects these materials sufficiently for the next decision.
+A sculptor can step back and see the whole figure. How can we do that in engineering?
 
-It brings together intent, users, architecture, current state, constraints, decisions and their grounds, checking results, methods, performers, and tools. The important property is the connection between them: which need led to a decision, how it was implemented, what was checked, and what would be affected by a change.
+Requirements describe what people expect. Models, code and working components show how the system works. Tests tell us which properties we have verified. A **whole engineering context** connects these sources to each other and to the conditions under which we build and use the system.
 
-The context need not fit in one document or one agent's memory. It must be recoverable when the decision is made. Its depth depends on the decision and the consequences of getting it wrong.
+Before revisiting an architectural decision, ask what prompted it, which components embody it and who a change would affect. Even if the records are scattered, we need those connections in time to decide.
 
-## One symptom, different necessary work
+## One symptom, different work {#one-symptom-different-necessary-work}
 
-Suppose a new customer cannot submit a request without a contract number. Making the field optional looks like a small interface change. Investigation reveals that the server also requires the number, and submitting the form starts an order that may only proceed after a contract exists.
+A new customer cannot send an inquiry without a contract number. Why not make the field optional?
 
-The necessary contribution is now a decision about handling prospective customers. AI can investigate alternatives, the product owner can choose the behavior, and implementation and checks follow from that choice.
+The AI agent traces the request and discovers that the server also checks the number. Submitting the form starts order fulfillment, which requires a signed contract.
 
-If a suitable preliminary-request form already exists and customers are simply sent to the wrong link, correcting the link may finish the task. The symptom is the same; the system state changes the required work.
+How should the company handle inquiries before a contract exists? AI can explore options. Suppose the product owner chooses to route inquiries to sales. Did the sales representative receive the message? Did fulfillment start prematurely?
+
+What if a form for prospective customers already exists, but the site links to the wrong form? Fixing the link and retracing the customer’s steps may suffice.
 
 ## Professional functions and performers
 
-Analysis, architecture, implementation, and assurance remain different engineering functions. Their methods and result criteria remain distinct. AI can perform several of them when it has the necessary knowledge and means; a separate specialist or agent is not required for every function.
+This work involves business analysis, application analysis, implementation and testing. Each function has its own methods and quality criteria. An AI agent with sufficient knowledge, context and tools can perform several of them.
 
-The person defines intent, value, important criteria, and delegation bounds. AI selects and applies methods, organizes the necessary work, performs it, and checks outcomes. Decisions retained by the person return to them. Specialist contributions and independent checks are connected where the task requires them.
+People set the goal, define what matters and decide what to delegate. Within those bounds, AI chooses and applies methods, organizes the work and checks the result. Specialist expertise or independent verification may require separate arrangements. A second agent alone cannot guarantee independence.
 
-## Forming the supporting system
+## When the organization itself changes {#forming-the-supporting-system}
 
-The same approach applies to the engineering team and its methods, knowledge, tools, and coordination. If work stops because the grounds for a design decision were lost, recovering the record may suffice. If the grounds were never obtained, inquiry is needed. If this problem recurs, the way knowledge is maintained may need to change.
+Suppose the team cannot explain why the form triggers fulfillment. If someone recorded the reasoning, find it. If nobody established the rationale, investigate. Repeated losses might warrant changing how the team hands over decisions. Can the next person recover the reasoning?
 
-The product reveals a missing supporting contribution; improving that support makes product work possible. Changes to the supporting environment remain tied to a purpose, checking, and authority.
+[DEC](/ewr/eng/foundations/dec/) explores when to recall a previous decision and how to check whether it still applies.
+
+Here the application is the **system of interest**. The team, its methods, knowledge, tools and coordination form the **enabling system**. Applying the same approach to that system is **Recursive System Formation**. We judge the change by the work on the product it enables or improves.
+
+An [iEWR experiment](/ewr/eng/cases/recursive-system-formation/) tested whether the environment could continue developing itself after an architectural change. The team installed release 7.0.6 in a separate project. A human delegated further changes and checks to AI, made the key decisions and authorized publication of release 7.0.8.
 
 ## A research hypothesis
 
-System Formation motivates the hypothesis that **complex systems need not require comparably complex organizations to create them**. Part of the effort may move into methods, infrastructure, context maintenance, checking, and correction.
+**A complex system may not need a comparably complex organization to build it.** Assigning several functions to one agent may reduce handoffs and approvals. Some costs may shift to methods, tools, context maintenance, verification and corrections.
 
-The hypothesis calls for project comparisons that account for result fitness, total costs, and organizational complexity: participants, dependencies, handoffs, and approvals. These comparisons should also account for the quality and constraints of alternatives.
+To test this hypothesis, compare ways of organizing work on real projects. [Intellectual Work Engineering (IWE)](/ewr/eng/foundations/iwe/) helps frame the comparison. How well did the result serve its purpose? What did it cost in total? How many participants were involved, who depended on whom and which decisions required agreement?
 
 ## Place in Instantiatio
 
-[AI-native-first](/ewr/eng/foundations/ai-native-first/) provides principles for organizing activity. System Formation explains how the system determines the necessary work. [EWR](/ewr/eng/foundations/ewr/) provides the supporting environment. In EWR S34, AI uses context, methods, tools, and feedback to organize and perform that work on a person's assignment.
+[Instantiatio](/ewr/eng/foundations/instantiatio/) studies how intent becomes reality. [AI-native-first](/ewr/eng/foundations/ai-native-first/) helps decide what to delegate. System Formation connects the choice of work to the state of the system. [EWR](/ewr/eng/foundations/ewr/) provides the environment for carrying it out.
+
+Think back to ideas you set aside because assembling and coordinating a team seemed too difficult. **Which could you bring to life now?**
 
 [Try EWR S34](/ewr/eng/try/) · [How EWR S34 works](/ewr/eng/how-iewr-works/) · [Русский](/ewr/ru/foundations/system-formation/)
