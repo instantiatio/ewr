@@ -223,3 +223,18 @@ label[role=button]:focus-visible { outline:3px solid #2879e7; outline-offset:5px
 .home-content .hero-section-ref a:focus-visible { outline:2px solid var(--ice); outline-offset:3px; }
 
 .foundation-nav.additional-reading a { display:block; }
+
+/* Keep the two IWE columns visible together, including on narrow screens. */
+.prose:has(> .iwe-title) table:not([class]) {
+  display:table;
+  min-width:0;
+  font-size:clamp(13px, 1.1vw, 15px);
+}
+@media(max-width:680px) {
+  .prose .iwe-title:lang(ru) { font-size:min(39px, 10vw); }
+  .prose:has(> .iwe-title) .md-typeset__table { padding-inline:0; }
+  .prose:has(> .iwe-title) table:not([class]) :is(th,td) {
+    padding:10px 6px;
+    overflow-wrap:anywhere;
+  }
+}
